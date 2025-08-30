@@ -4,6 +4,7 @@ from datetime import date, datetime
 import argparse
 from collections import defaultdict
 
+
 DB_PATH = Path("expenses.json")
 
 def load_data():
